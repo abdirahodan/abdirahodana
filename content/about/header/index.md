@@ -52,6 +52,13 @@ number_categories: 0 # set to zero to exclude
 .ha .ha-tl h3{font-size:21px;margin:3px 0 5px}
 .ha-tl p{margin:0;font-size:15px;color:var(--ha-muted)}
 .ha-tl a{color:var(--ha-accent)}
+.ha-contact{text-align:center;color:#fff;background:#7B1E2E;box-shadow:0 0 0 100vmax #7B1E2E;clip-path:inset(0 -100vmax);padding:60px 0 48px;margin-top:50px}
+.ha .ha-contact h2{color:#fff}
+.ha-contact p{margin:12px auto 24px;max-width:50ch}
+.ha-links{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.ha .ha-links a,.ha .ha-links button{font:inherit;color:#fff;text-decoration:none;background:none;border:1.5px solid #fff;border-radius:999px;padding:10px 20px;cursor:pointer;transition:background .2s,color .2s}
+.ha .ha-links a:hover,.ha .ha-links button:hover{background:#fff;color:#7B1E2E}
+.ha-contact .ha-mail{font-size:14px;margin:18px auto 0;opacity:.85}
 @media(max-width:640px){.ha-tag.a{left:-14px;top:14%}.ha-tag.b{right:-14px;top:61%}.ha-tag.c{left:-14px;top:87%}.ha-tag{font-size:12px;padding:6px 10px}}
 @media (prefers-reduced-motion:reduce){.ha *,.ha *::before,.ha *::after{animation:none!important;transition:none!important}}
 </style>
@@ -130,12 +137,29 @@ number_categories: 0 # set to zero to exclude
   </ul>
 </div>
 
+<!-- Contact -->
+<div class="ha-contact">
+  <h2>Let’s talk data</h2>
+  <p>I’m looking for a role in business intelligence, ideally in pharma or healthcare. I’d love to hear what you’re working on.</p>
+  <div class="ha-links">
+    <a href="mailto:abdirahodan@gmail.com">Email me</a>
+    <button type="button" id="ha-copy">Copy email</button>
+    <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/hodanabdirahman">LinkedIn</a>
+    <a target="_blank" rel="noopener" href="https://public.tableau.com/app/profile/abdirahodan/vizzes">Tableau</a>
+  </div>
+  <p class="ha-mail">abdirahodan@gmail.com</p>
+</div>
+
 </div>
 <script>
 (function(){
   var words=['decisions','businesses','healthcare','communities'],r=document.getElementById('ha-rot'),i=0;
   if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)
     setInterval(function(){r.classList.add('out');setTimeout(function(){i=(i+1)%words.length;r.textContent=words[i];r.classList.remove('out');},360);},2600);
+  document.getElementById('ha-copy').addEventListener('click',function(e){
+    var b=e.currentTarget,done=function(t){b.textContent=t;setTimeout(function(){b.textContent='Copy email';},2200);};
+    try{navigator.clipboard.writeText('abdirahodan@gmail.com').then(function(){done('Copied!');},function(){done('abdirahodan@gmail.com');});}catch(x){done('abdirahodan@gmail.com');}
+  });
   var box=document.getElementById('ha-chips');
   box.addEventListener('click',function(e){
     var c=e.target.closest('.ha-chip');if(!c)return;
