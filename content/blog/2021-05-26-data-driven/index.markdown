@@ -6,7 +6,7 @@ card_label: "Essay"
 card_topics: "equity"
 title: "Unleashing the Power of Data"
 subtitle: ""
-excerpt: "Relevance of Misused Data"
+excerpt: "Why misused data matters, and how better data literacy helps prevent it."
 date: 2022-08-27
 author: "Hodan Abdirahman"
 draft: false

@@ -2,9 +2,7 @@
 title: A Blog
 heading: "Bytes & Insights"
 lead: "I chat about all things at the crossroads of economics and data science - breaking down big ideas into bite-sized, easy-to-digest pieces."
-description: |
-  This is a fully featured blog that supports categories, 
-  tags, series, and pagination.
+description: "Hodan Abdirahman on economics and data science, broken down into bite-sized, easy-to-digest pieces."
 author: "Hodan Abdirahman"
 show_post_thumbnail: true
 show_author_byline: true

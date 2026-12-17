@@ -30,7 +30,7 @@ enableEmoji = true
 [params]
   orgName = "Hodan Abdirahman"
   orgLocal = "United States"
-  description = "A modern, beautiful, and easily configurable blog theme for Hugo."
+  description = "Hodan Abdirahman’s dashboards, research and data stories."
   favicon = "/img/logo.ico"
   logo = "/img/logo.png"
   mainSections = ["blog", "project", "talk"]
@@ -41,7 +41,7 @@ enableEmoji = true
   socialInFooter = true
   # Default image for social sharing and search engines. 
   # Place image file in `static` folder and specify image name here.
-  sharing_image = "/img/papillons.jpg"
+  sharing_image = "/img/link-preview.jpg"
   # Twitter username (without @). Used when a visitor shares your site on Twitter.
   twitter = "abdirahodan"
   

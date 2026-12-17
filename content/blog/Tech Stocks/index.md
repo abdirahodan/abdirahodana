@@ -5,7 +5,7 @@ card_icon: stocks
 card_label: "Data story"
 card_topics: "econ"
 title: "Tech Giants Tumble: Have these Tech Giants Reached Their Limit?"
-subtitle: "An R Package"
+subtitle: ""
 excerpt: "Interestingly, mega-cap technology stocks were considered one of the most promising investments for stock investors in 2020 and 2021."
 date: 2023-05-05
 author: "Hodan Abdirahman"

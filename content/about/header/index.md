@@ -21,21 +21,30 @@ number_categories: 0 # set to zero to exclude
     <a href="mailto:abdirahodan@gmail.com" aria-label="Email"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 4h18a1 1 0 0 1 1 1v.500l-10 6.300L2 5.500V5a1 1 0 0 1 1-1zM2 7.900l10 6.300 10-6.300V19a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z"/></svg></a>
     <a target="_blank" rel="noopener" href="https://public.tableau.com/app/profile/abdirahodan/vizzes" aria-label="Tableau"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20h18v2H3zM4 11h4v7H4zM10 3h4v15h-4zM16 7h4v11h-4z"/></svg></a>
   </div>
-  <p class="ha-bio">I’m a Business Analytics graduate student with a B.S. in Economics and a concentration in Data Science. My background includes environmental data analysis, quantitative research, and reporting automation. At Schneider Electric, I built datasets, automated reporting workflows and developed dashboards for executives, and today I also tutor English language learners.</p>
+  <p class="ha-bio">I’m a Business Analytics graduate student at UMass Lowell with a B.S. in Economics and a concentration in Data Science. My background includes environmental data analysis, quantitative research, and reporting automation. At Schneider Electric, I built KPI dashboards for executives and automated reporting workflows, and today I also tutor English language learners.</p>
 </div>
 
 <!-- Projects: copy one <a class="ha-card"> block to add a new project.
-     data-t sets which filter it shows under: health, equity or econ -->
+     data-t sets which filter it shows under: dash, health, equity or econ -->
 <div class="ha-section">
   <h2>Things I’ve made</h2>
-  <p class="ha-lead">Research, models and data stories. Pick a topic.</p>
+  <p class="ha-lead">Dashboards, research, models and data stories. Pick a topic.</p>
   <div class="ha-chips" id="ha-chips">
     <button class="ha-chip" type="button" data-f="all" aria-pressed="true">All</button>
+    <button class="ha-chip" type="button" data-f="dash" aria-pressed="false">Dashboards</button>
     <button class="ha-chip" type="button" data-f="health" aria-pressed="false">Health &amp; environment</button>
     <button class="ha-chip" type="button" data-f="equity" aria-pressed="false">Cities &amp; equity</button>
     <button class="ha-chip" type="button" data-f="econ" aria-pressed="false">Economics &amp; modeling</button>
   </div>
   <div class="ha-grid">
+    <a class="ha-card" data-t="dash" target="_blank" rel="noopener" href="https://public.tableau.com/app/profile/abdirahodan/viz/CompanyComplaints_16859066571650/Dashboard1">
+      <div class="ha-art"><svg viewBox="0 0 48 48"><rect x="5" y="8" width="38" height="32" rx="5"/><path d="M5 17h38M14 33v-7M24 33V23M34 33v-5"/></svg></div>
+      <div class="ha-body"><span class="ha-meta">Tableau dashboard · 2023</span><h3>Financial complaints</h3><p>75,000+ consumer complaints from 2011 to 2020, broken down by issue, product, state and channel, with response and dispute rates.</p><span class="ha-go">View dashboard →</span></div>
+    </a>
+    <a class="ha-card" data-t="dash" target="_blank" rel="noopener" href="https://public.tableau.com/app/profile/abdirahodan/viz/CustomerAnalysis_16842652385060/Dashboard1">
+      <div class="ha-art"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="8"/><path d="M24 6v10M31 28l9 5"/></svg></div>
+      <div class="ha-body"><span class="ha-meta">Tableau dashboard · 2023</span><h3>Customer analysis</h3><p>$233M in revenue broken down by state, region, month, age group, product category and gender.</p><span class="ha-go">View dashboard →</span></div>
+    </a>
     <a class="ha-card" data-t="health" href="/talk/climate-change-imr/">
       <div class="ha-art"><svg viewBox="0 0 48 48"><path d="M24 40S7 30 7 18a9 9 0 0 1 17-4 9 9 0 0 1 17 4c0 12-17 22-17 22z"/><path d="M10 25h9l3-7 5 13 3-6h8"/></svg></div>
       <div class="ha-body"><span class="ha-meta">Research · 2024</span><h3>Climate change and infant mortality</h3><p>A two-way fixed effects model of how environmental stressors relate to infant health and gender-based violence in the U.S.</p><span class="ha-go">Read it →</span></div>
@@ -67,14 +76,25 @@ number_categories: 0 # set to zero to exclude
   </div>
 </div>
 
+<!-- Skills: each <li> is one skill -->
+<div class="ha-section">
+  <h2>What I work with</h2>
+  <div class="ha-skills">
+    <div><h3>Data &amp; automation</h3><ul><li>SQL</li><li>R</li><li>Python</li><li>Tableau</li><li>Power BI</li><li>Excel</li><li>Power Automate</li><li>VBA</li><li>Microsoft Forms</li></ul></div>
+    <div><h3>Reporting</h3><ul><li>Executive dashboards</li><li>KPI monitoring</li><li>Data validation</li><li>Process documentation</li><li>EHS risk assessment</li></ul></div>
+    <div><h3>Research &amp; collaboration</h3><ul><li>Quantitative research</li><li>Stakeholder communication</li><li>Cross-functional coordination</li><li>Workflow standardization</li></ul></div>
+  </div>
+</div>
+
 <!-- Timeline: each <li> is one step -->
 <div class="ha-section">
   <h2>How I got here</h2>
   <ul class="ha-tl">
-    <li><small>Now</small><h3>Master’s in Business Analytics</h3><p>Expanding my knowledge of healthcare analytics: how data can improve operations, resource allocation and patient outcomes.</p></li>
+    <li><small>Now · Expected Dec 2027</small><h3>M.S. in Business Analytics, UMass Lowell</h3><p>Coursework in business intelligence, data mining and data quality. I’m also expanding my knowledge of healthcare analytics: how data can improve operations, resource allocation and patient outcomes.</p></li>
     <li><small>Now</small><h3>English language (ELL) tutor</h3><p>Helping English learners build confidence, and getting very good at explaining complicated things simply, which is half the job of a data analyst.</p></li>
-    <li><small>Aug 2023 – Jan 2025</small><h3>Environmental, Health and Safety Intern, Schneider Electric</h3><p>Built centralized datasets, automated reporting, analyzed risk trends and made dashboards for executives. <a href="https://blog.se.com/life-at-schneider-electric/2024/07/25/interns-making-an-impact/" target="_blank" rel="noopener">Featured in their Intern Impact campaign →</a></p></li>
-    <li><small>Undergrad</small><h3>B.S. in Economics</h3><p>Concentration in Data Science.</p></li>
+    <li><small>Mar 2025 – Apr 2026</small><h3>Substitute and Long-Term Business Teacher, Mechanicsburg Area School District</h3><p>Supported middle and high school classrooms, adapting instruction to what students needed while keeping an organized, welcoming place to learn.</p></li>
+    <li><small>Aug 2023 – Jan 2025</small><h3>Environmental, Health and Safety Intern, Schneider Electric</h3><p>Built KPI dashboards and executive-ready visuals to track risk and safety metrics, automated data collection and reporting with Excel, Power Automate, Microsoft Forms and VBA, and helped develop a North America risk assessment protocol. <a href="https://blog.se.com/life-at-schneider-electric/2024/07/25/interns-making-an-impact/" target="_blank" rel="noopener">Featured in their Intern Impact campaign →</a></p></li>
+    <li><small>Dec 2024</small><h3>B.S. in Economics and Data Science, Shippensburg University</h3><p>Dean’s List, Spring and Fall 2023. Coursework in statistics, environmental economics, microeconomics, macroeconomics, R, Python and Java.</p></li>
   </ul>
 </div>
 

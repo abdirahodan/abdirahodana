@@ -1,7 +1,7 @@
 ---
 title: "About"
 description: |
-  A Hugo theme made for R Markdown users.
+  Hodan Abdirahman is a Business Analytics grad student at UMass Lowell. See her dashboards, research, data stories and experience.
 show_header: true
 sidebar_left: false
 # Keep this! Do not edit.

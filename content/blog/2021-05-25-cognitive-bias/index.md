@@ -13,7 +13,7 @@ draft: false
 # layout options: single, single-sidebar
 layout: single
 categories:
-- Theme features
+- Decision-making
 ---
 In our everyday lives, we find ourselves making countless decisions, both big and small. It's fascinating to think about how our minds, much like a trusted friend, can sometimes lead us astray due to biases that cloud our judgment. It's as if our brains have their own quirks, their own little shortcuts that help us process information quickly. But here's the catch: these mental shortcuts, called heuristics, can sometimes introduce biases that sway our perception and decision-making. Trust me, I've been there too. That's why I'm excited to dive into the captivating realm of cognitive bias with you in this blog post.
 
@@ -24,6 +24,3 @@ Now, don't get me wrong. We can't completely eliminate cognitive biases from our
 Oh, and let's not forget the importance of verifying information from multiple credible sources. It's all too easy to fall prey to misleading or biased data. So, take a moment to fact-check, to ensure you're standing on solid ground. And while you're at it, why not develop your critical thinking skills? That way, you can confidently assess the reliability and accuracy of information that comes your way.
 
 Sure, cognitive bias is deeply ingrained within our human cognition. But understanding its existence and influence gives us the power to enhance our decision-making abilities. It's about acknowledging our biases, seeking out diverse perspectives, and critically evaluating the information we encounter. Together, we can navigate the labyrinth of cognitive biases and make choices that are more informed, more thoughtful. Let's harness the power of awareness to become better decision-makers and foster a more rational and open-minded society. Trust me, the journey is worth it.
-Exciting developments are underway for a captivating project closely tied to this very blog.
-
-**A project illustrating this concept is currently in progress**
