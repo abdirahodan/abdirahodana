@@ -1,4 +1,9 @@
 ---
+card_title: "Race and student loan debt"
+card_text: "Patterns and trends in student debt across racial groups, explored and visualized in R."
+card_icon: cap
+card_label: "Data story"
+card_topics: "equity econ"
 title: "Exploring Racial Disparities in Student Loan Debt"
 excerpt: "Throughout this analysis, we will leverage the capabilities of R to explore and visualize the data, aiming to uncover patterns and trends related to student loan debt among different racial groups."
 date: 2019-07-01

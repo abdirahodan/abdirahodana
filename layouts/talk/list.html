@@ -1,0 +1,13 @@
+{{ define "main" }}
+<main class="page-main ph4 pb5" role="main">
+<div class="ha">
+  <div class="ha-pagehead">
+    <h1 class="ha-title">{{ .Title }}</h1>
+    {{ with .Description }}<p>{{ . }}</p>{{ end }}
+  </div>
+  <div class="ha-grid ha-grid-2">
+    {{ range .RegularPages.ByDate.Reverse }}{{ partial "ha/card.html" . }}{{ end }}
+  </div>
+</div>
+</main>
+{{ end }}

@@ -1,4 +1,9 @@
 ---
+card_title: "Tech giants tumble"
+card_text: "Have mega-cap tech stocks reached their limit? A look at the market in R."
+card_icon: stocks
+card_label: "Data story"
+card_topics: "econ"
 title: "Tech Giants Tumble: Have these Tech Giants Reached Their Limit?"
 subtitle: "An R Package"
 excerpt: "Interestingly, mega-cap technology stocks were considered one of the most promising investments for stock investors in 2020 and 2021."

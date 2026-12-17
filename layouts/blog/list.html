@@ -1,0 +1,30 @@
+{{ define "main" }}
+<main class="page-main ph4 pb5" role="main">
+<div class="ha">
+  <div class="ha-pagehead">
+    <h1 class="ha-title">{{ .Params.heading | default .Title }}</h1>
+    {{ with .Params.lead }}<p>{{ . }}</p>{{ end }}
+  </div>
+  <div class="ha-chips" id="ha-chips">
+    <button class="ha-chip" type="button" data-f="all" aria-pressed="true">All</button>
+    <button class="ha-chip" type="button" data-f="health" aria-pressed="false">Health &amp; environment</button>
+    <button class="ha-chip" type="button" data-f="equity" aria-pressed="false">Cities &amp; equity</button>
+    <button class="ha-chip" type="button" data-f="econ" aria-pressed="false">Economics &amp; modeling</button>
+  </div>
+  <div class="ha-grid">
+    {{ range .RegularPages.ByDate.Reverse }}{{ partial "ha/card.html" . }}{{ end }}
+  </div>
+</div>
+<script>
+(function(){
+  var box=document.getElementById('ha-chips');
+  box.addEventListener('click',function(e){
+    var c=e.target.closest('.ha-chip');if(!c)return;
+    var f=c.getAttribute('data-f');
+    box.querySelectorAll('.ha-chip').forEach(function(x){x.setAttribute('aria-pressed',x===c);});
+    document.querySelectorAll('.ha-card').forEach(function(k){k.hidden=f!=='all'&&(k.getAttribute('data-t')||'').split(' ').indexOf(f)<0;});
+  });
+})();
+</script>
+</main>
+{{ end }}

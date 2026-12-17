@@ -1,4 +1,9 @@
 ---
+card_title: "NYPD hate crimes"
+card_text: "Exploring hate crime data in New York City and what it means for community safety."
+card_icon: shield
+card_label: "Data story"
+card_topics: "equity"
 title: "NYPD Hate Crimes"
 excerpt: "Exploring hate crimes in cities is crucial for community well-being and safety, especially in a diverse setting like New York City."
 date: 2023-12-15

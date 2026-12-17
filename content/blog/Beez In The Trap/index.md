@@ -1,4 +1,9 @@
 ---
+card_title: "Lost buzz: bee colony losses"
+card_text: "Maps, correlations and clustering on USDA data to see what’s happening to America’s honeybees."
+card_icon: bee
+card_label: "Data story"
+card_topics: "health"
 title: "Lost Buzz: Tracking Trends and Factors in Bee Colony Losses"
 excerpt: "Raising awareness of threats facing honeybees and their indispensable pollination services through data-driven storytelling."
 date: 2023-08-11

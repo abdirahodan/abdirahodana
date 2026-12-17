@@ -1,5 +1,7 @@
 ---
 title: A Blog
+heading: "Bytes & Insights"
+lead: "I chat about all things at the crossroads of economics and data science - breaking down big ideas into bite-sized, easy-to-digest pieces."
 description: |
   This is a fully featured blog that supports categories, 
   tags, series, and pagination.
@@ -8,7 +10,7 @@ show_post_thumbnail: true
 show_author_byline: true
 show_post_date: true
 # for listing page layout
-layout: list-sidebar # list, list-sidebar, list-grid
+layout: list # list, list-sidebar, list-grid
 
 # for list-sidebar layout
 sidebar: 

@@ -1,4 +1,9 @@
 ---
+card_title: "Astronaut missions"
+card_text: "Comparing regression techniques on astronaut mission data."
+card_icon: rocket
+card_label: "Modeling"
+card_topics: "econ"
 title: "Comparing Regression Techniques for
 Astronaut Mission Duration"
 excerpt: "As I delve into the data set, my focus is set on using the total number of missions as the

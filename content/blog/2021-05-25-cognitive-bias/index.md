@@ -1,4 +1,9 @@
 ---
+card_title: "Navigating the maze of cognitive bias"
+card_text: "How mental shortcuts sway our decisions, and what we can do about it."
+card_icon: bulb
+card_label: "Essay"
+card_topics: "econ"
 title: "Navigating the Maze of Cognitive Bias: Harnessing Awareness for Better Decision-Making"
 excerpt: "In our everyday lives, we find ourselves making countless decisions, both big and small."
 subtitle: ""

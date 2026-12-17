@@ -3,65 +3,6 @@
 title: "" # leave blank to exclude
 number_categories: 0 # set to zero to exclude
 ---
-<style>
-.ha{--ha-accent:#7B1E2E;--ha-olive:#40453A;--ha-muted:#5C625F;--ha-line:#E3E5E2;--ha-soft:#ECEDE8;max-width:1000px;margin:0 auto;line-height:1.65}
-.ha *{box-sizing:border-box}
-.ha h1,.ha h2,.ha h3{line-height:1.15;color:var(--ha-olive);font-weight:400;margin:0}
-.ha h2{font-size:clamp(28px,4vw,40px)}
-.ha-hero{text-align:center;padding:40px 0 30px}
-.ha-frame{position:relative;width:min(330px,76vw);margin:0 auto 46px;animation:ha-rise .9s ease both}
-.ha-frame::before{content:"";position:absolute;inset:-18px;border:1.5px solid var(--ha-accent);border-radius:999px 999px 38px 38px;opacity:.4}
-.ha-pic{overflow:hidden;border-radius:999px 999px 24px 24px;aspect-ratio:4/5;box-shadow:0 22px 50px -20px rgba(30,40,60,.5);background:var(--ha-soft);isolation:isolate}
-.ha-pic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s ease}
-.ha-pic:hover img{transform:scale(1.06)}
-.ha-tag{position:absolute;background:#fff;color:#2E3230;border:1px solid var(--ha-line);border-radius:999px;padding:8px 15px;font-size:14px;font-weight:500;line-height:1.4;box-shadow:0 8px 22px -10px rgba(0,0,0,.35);animation:ha-bob 5s ease-in-out infinite;white-space:nowrap}
-.ha-tag.a{left:-92px;top:32%}.ha-tag.b{right:-106px;top:55%;animation-delay:1.4s}.ha-tag.c{left:-108px;top:80%;animation-delay:2.6s}
-@keyframes ha-bob{50%{transform:translateY(-9px)}}
-@keyframes ha-rise{from{opacity:0;transform:translateY(22px)}}
-.ha .ha-name{font-size:clamp(42px,7vw,72px);font-weight:300;color:var(--ha-accent)}
-.ha-place{letter-spacing:.11em;text-transform:uppercase;color:var(--ha-accent);margin:18px 0 0}
-.ha-say{font-size:clamp(23px,3.4vw,34px);line-height:1.35;color:var(--ha-olive);margin:26px 0 0}
-.ha-rot{display:inline-block;color:var(--ha-accent);border-bottom:2px solid var(--ha-olive);transition:opacity .35s,transform .35s}
-.ha-rot.out{opacity:0;transform:translateY(8px)}
-.ha-social{display:flex;gap:8px;justify-content:center;margin-top:18px}
-.ha-social a{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;color:var(--ha-accent);transition:background .2s}
-.ha-social a:hover{background:var(--ha-soft)}
-.ha-bio{max-width:60ch;margin:12px auto 0}
-.ha-section{padding:60px 0 10px}
-.ha-lead{color:var(--ha-muted);margin:10px 0 28px}
-.ha-chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
-.ha-chip{font:inherit;font-size:15px;color:#2E3230;border:1px solid var(--ha-line);background:#fff;border-radius:999px;padding:9px 16px;cursor:pointer;transition:.2s}
-.ha-chip[aria-pressed=true]{background:var(--ha-olive);color:#fff;border-color:var(--ha-olive)}
-.ha-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr));gap:18px}
-.ha-card{display:flex;flex-direction:column;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--ha-line);border-radius:20px;overflow:hidden;transition:transform .25s,box-shadow .25s}
-.ha-card[hidden]{display:none}
-.ha-card:hover{transform:translateY(-6px);box-shadow:0 18px 34px -20px rgba(30,40,60,.55)}
-.ha-art{height:122px;display:grid;place-items:center;background:var(--ha-soft);color:var(--ha-accent)}
-.ha-card:nth-child(even) .ha-art{color:var(--ha-olive)}
-.ha-art svg{width:66px;height:66px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;transition:transform .35s}
-.ha-card:hover .ha-art svg{transform:scale(1.18) rotate(-6deg)}
-.ha-body{padding:16px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
-.ha-meta{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--ha-muted)}
-.ha .ha-card h3{font-size:21px}
-.ha-card p{margin:0;font-size:15px;line-height:1.55;color:var(--ha-muted)}
-.ha-go{margin-top:auto;font-weight:500;color:var(--ha-accent);font-size:15px}
-.ha-tl{list-style:none;margin:28px 0 0;padding:0 0 0 9px;max-width:720px}
-.ha-tl li{position:relative;padding:0 0 28px 28px;border-left:2px solid var(--ha-line)}
-.ha-tl li::before{content:"";position:absolute;left:-9px;top:7px;width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--ha-accent)}
-.ha-tl small{color:var(--ha-muted);letter-spacing:.09em;text-transform:uppercase;font-size:12px}
-.ha .ha-tl h3{font-size:21px;margin:3px 0 5px}
-.ha-tl p{margin:0;font-size:15px;color:var(--ha-muted)}
-.ha-tl a{color:var(--ha-accent)}
-.ha-contact{text-align:center;color:#fff;background:#7B1E2E;box-shadow:0 0 0 100vmax #7B1E2E;clip-path:inset(0 -100vmax);padding:60px 0 48px;margin-top:50px}
-.ha .ha-contact h2{color:#fff}
-.ha-contact p{margin:12px auto 24px;max-width:50ch}
-.ha-links{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-.ha .ha-links a,.ha .ha-links button{font:inherit;color:#fff;text-decoration:none;background:none;border:1.5px solid #fff;border-radius:999px;padding:10px 20px;cursor:pointer;transition:background .2s,color .2s}
-.ha .ha-links a:hover,.ha .ha-links button:hover{background:#fff;color:#7B1E2E}
-.ha-contact .ha-mail{font-size:14px;margin:18px auto 0;opacity:.85}
-@media(max-width:640px){.ha-tag.a{left:-14px;top:14%}.ha-tag.b{right:-14px;top:61%}.ha-tag.c{left:-14px;top:87%}.ha-tag{font-size:12px;padding:6px 10px}}
-@media (prefers-reduced-motion:reduce){.ha *,.ha *::before,.ha *::after{animation:none!important;transition:none!important}}
-</style>
 <div class="ha">
 
 <!-- Top: photo, skills and intro -->
@@ -80,7 +21,7 @@ number_categories: 0 # set to zero to exclude
     <a href="mailto:abdirahodan@gmail.com" aria-label="Email"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 4h18a1 1 0 0 1 1 1v.500l-10 6.300L2 5.500V5a1 1 0 0 1 1-1zM2 7.900l10 6.300 10-6.300V19a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z"/></svg></a>
     <a target="_blank" rel="noopener" href="https://public.tableau.com/app/profile/abdirahodan/vizzes" aria-label="Tableau"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20h18v2H3zM4 11h4v7H4zM10 3h4v15h-4zM16 7h4v11h-4z"/></svg></a>
   </div>
-  <p class="ha-bio">I’m a Business Analytics graduate student with a B.S. in Economics and a concentration in Data Science. My background includes environmental data analysis, quantitative research, and reporting automation. I’m looking for a role in business intelligence, ideally in pharma or healthcare, but I love a good data problem in any industry.</p>
+  <p class="ha-bio">I’m a Business Analytics graduate student with a B.S. in Economics and a concentration in Data Science. My background includes environmental data analysis, quantitative research, and reporting automation. At Schneider Electric, I built datasets, automated reporting workflows and developed dashboards for executives, and today I also tutor English language learners.</p>
 </div>
 
 <!-- Projects: copy one <a class="ha-card"> block to add a new project.
@@ -130,7 +71,7 @@ number_categories: 0 # set to zero to exclude
 <div class="ha-section">
   <h2>How I got here</h2>
   <ul class="ha-tl">
-    <li><small>Now</small><h3>Master’s in Business Analytics</h3><p>Working toward a career in business intelligence, with a special interest in pharma and healthcare.</p></li>
+    <li><small>Now</small><h3>Master’s in Business Analytics</h3><p>Expanding my knowledge of healthcare analytics: how data can improve operations, resource allocation and patient outcomes.</p></li>
     <li><small>Now</small><h3>English language (ELL) tutor</h3><p>Helping English learners build confidence, and getting very good at explaining complicated things simply, which is half the job of a data analyst.</p></li>
     <li><small>Aug 2023 – Jan 2025</small><h3>Environmental, Health and Safety Intern, Schneider Electric</h3><p>Built centralized datasets, automated reporting, analyzed risk trends and made dashboards for executives. <a href="https://blog.se.com/life-at-schneider-electric/2024/07/25/interns-making-an-impact/" target="_blank" rel="noopener">Featured in their Intern Impact campaign →</a></p></li>
     <li><small>Undergrad</small><h3>B.S. in Economics</h3><p>Concentration in Data Science.</p></li>
@@ -140,10 +81,9 @@ number_categories: 0 # set to zero to exclude
 <!-- Contact -->
 <div class="ha-contact">
   <h2>Let’s talk data</h2>
-  <p>I’m looking for a role in business intelligence, ideally in pharma or healthcare. I’d love to hear what you’re working on.</p>
+  <p>Want to talk data, research or a project? I’d love to hear from you.</p>
   <div class="ha-links">
     <a href="mailto:abdirahodan@gmail.com">Email me</a>
-    <button type="button" id="ha-copy">Copy email</button>
     <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/hodanabdirahman">LinkedIn</a>
     <a target="_blank" rel="noopener" href="https://public.tableau.com/app/profile/abdirahodan/vizzes">Tableau</a>
   </div>
@@ -156,10 +96,6 @@ number_categories: 0 # set to zero to exclude
   var words=['decisions','businesses','healthcare','communities'],r=document.getElementById('ha-rot'),i=0;
   if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)
     setInterval(function(){r.classList.add('out');setTimeout(function(){i=(i+1)%words.length;r.textContent=words[i];r.classList.remove('out');},360);},2600);
-  document.getElementById('ha-copy').addEventListener('click',function(e){
-    var b=e.currentTarget,done=function(t){b.textContent=t;setTimeout(function(){b.textContent='Copy email';},2200);};
-    try{navigator.clipboard.writeText('abdirahodan@gmail.com').then(function(){done('Copied!');},function(){done('abdirahodan@gmail.com');});}catch(x){done('abdirahodan@gmail.com');}
-  });
   var box=document.getElementById('ha-chips');
   box.addEventListener('click',function(e){
     var c=e.target.closest('.ha-chip');if(!c)return;
