@@ -1,0 +1,59 @@
+{{/* Any project card that links to a Tableau Public dashboard opens in a pop-up on larger screens.
+     Optional: add data-size="WIDTHxHEIGHT" to the card to match the dashboard's size. */}}
+<style>
+.ha-viz{padding:0;border:0;border-radius:20px;background:#fff;color:#2E3230;box-shadow:0 30px 70px -20px rgba(20,25,35,.6);max-width:98vw;max-height:98vh;overflow:hidden}
+.ha-viz::backdrop{background:rgba(30,34,30,.55)}
+.ha-viz-bar{display:flex;align-items:center;gap:12px;padding:9px 10px 9px 20px;border-bottom:1px solid #E3E5E2}
+.ha-viz-bar span{flex:1;font-size:18px;color:#40453A}
+.ha-viz-bar a{color:#7B1E2E !important;font-size:14px;text-decoration:none !important;border:1.5px solid #7B1E2E;border-radius:999px;padding:7px 14px;transition:background .2s,color .2s}
+.ha-viz-bar a:hover{background:#7B1E2E;color:#fff !important}
+.ha-viz-bar button{font:inherit;font-size:26px;line-height:1;width:40px;height:40px;border-radius:50%;border:0;background:#ECEDE8;color:#40453A;cursor:pointer;transition:background .2s,color .2s}
+.ha-viz-bar button:hover{background:#7B1E2E;color:#fff}
+.ha-viz-box{overflow-x:hidden;overflow-y:auto}
+.ha-viz-fit{position:relative;overflow:hidden}
+.ha-viz-fit iframe{position:absolute;left:0;top:0;border:0;max-width:none;transform-origin:0 0}
+</style>
+<script>
+(function(){
+  if(typeof HTMLDialogElement==='undefined')return;
+  var d,box,fit,title,link,close,frame,W,H;
+  function size(){
+    var room=window.innerHeight*.96-62;
+    var s=Math.min(1,window.innerWidth*.95/W,Math.max(.7,room/H));
+    fit.style.width=Math.floor(W*s)+'px';fit.style.height=Math.floor(H*s)+'px';
+    box.style.maxHeight=Math.floor(room)+'px';
+    if(frame){frame.style.width=W+'px';frame.style.height=H+'px';frame.style.transform='scale('+s+')';}
+  }
+  function build(){
+    d=document.createElement('dialog');d.className='ha-viz';
+    d.innerHTML='<div class="ha-viz-bar"><span></span><a target="_blank" rel="noopener">Open on Tableau</a><button type="button" aria-label="Close">\u00d7</button></div><div class="ha-viz-box"><div class="ha-viz-fit"></div></div>';
+    document.body.appendChild(d);
+    title=d.querySelector('span');link=d.querySelector('a');close=d.querySelector('button');
+    box=d.querySelector('.ha-viz-box');fit=d.querySelector('.ha-viz-fit');
+    close.addEventListener('click',function(){d.close();});
+    d.addEventListener('click',function(e){if(e.target===d)d.close();});
+    d.addEventListener('close',function(){
+      if(frame){frame.remove();frame=null;}
+      document.documentElement.style.overflow='';
+    });
+    window.addEventListener('resize',function(){if(d.open)size();});
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('a.ha-card');
+    if(!a||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+    var m=a.href.match(/^https:\/\/public\.tableau\.com\/app\/profile\/[^/]+\/viz\/([^/]+)\/([^/?#]+)/);
+    if(!m||!window.matchMedia('(min-width:900px)').matches)return;
+    e.preventDefault();
+    if(!d)build();
+    var z=(a.getAttribute('data-size')||'1200x1000').split('x');W=+z[0];H=+z[1];
+    var h=a.querySelector('h3');
+    title.textContent=h?h.textContent:'Dashboard';link.href=a.href;
+    frame=document.createElement('iframe');
+    frame.title=title.textContent;frame.allowFullscreen=true;
+    frame.src='https://public.tableau.com/views/'+m[1]+'/'+m[2]+'?:embed=y&:showVizHome=no&:device=desktop';
+    fit.appendChild(frame);size();
+    document.documentElement.style.overflow='hidden';
+    d.showModal();box.scrollTop=0;
+  });
+})();
+</script>

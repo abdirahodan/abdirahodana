@@ -15,7 +15,6 @@ number_categories: 0 # set to zero to exclude
   </div>
   <h1 class="ha-name">Hello, I’m Hodan</h1>
   <p class="ha-place">Greater Boston Area</p>
-  <p class="ha-say">I use data to improve <span class="ha-rot" id="ha-rot">decisions</span></p>
   <div class="ha-social">
     <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/hodanabdirahman" aria-label="LinkedIn"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.500v17A1.500 1.500 0 0 0 3.500 22h17a1.500 1.500 0 0 0 1.500-1.500v-17A1.500 1.500 0 0 0 20.500 2zM8 19H5v-9h3zM6.500 8.250a1.750 1.750 0 1 1 0-3.500 1.750 1.750 0 0 1 0 3.500zM19 19h-3v-4.700c0-1.400-.6-2-1.600-2-1.100 0-1.900.800-1.900 2.200V19h-3v-9h2.900v1.300c.400-.8 1.400-1.500 2.800-1.500 2 0 3.800 1.200 3.800 3.900z"/></svg></a>
     <a href="mailto:abdirahodan@gmail.com" aria-label="Email"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 4h18a1 1 0 0 1 1 1v.500l-10 6.300L2 5.500V5a1 1 0 0 1 1-1zM2 7.900l10 6.300 10-6.300V19a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z"/></svg></a>
@@ -37,11 +36,11 @@ number_categories: 0 # set to zero to exclude
     <button class="ha-chip" type="button" data-f="econ" aria-pressed="false">Economics &amp; modeling</button>
   </div>
   <div class="ha-grid">
-    <a class="ha-card" data-t="dash" target="_blank" rel="noopener" href="https://public.tableau.com/app/profile/abdirahodan/viz/CompanyComplaints_16859066571650/Dashboard1">
+    <a class="ha-card" data-t="dash" data-size="1050x1000" target="_blank" rel="noopener" href="https://public.tableau.com/app/profile/abdirahodan/viz/CompanyComplaints_16859066571650/Dashboard1">
       <div class="ha-art"><svg viewBox="0 0 48 48"><rect x="5" y="8" width="38" height="32" rx="5"/><path d="M5 17h38M14 33v-7M24 33V23M34 33v-5"/></svg></div>
       <div class="ha-body"><span class="ha-meta">Tableau dashboard · 2023</span><h3>Financial complaints</h3><p>75,000+ consumer complaints from 2011 to 2020, broken down by issue, product, state and channel, with response and dispute rates.</p><span class="ha-go">View dashboard →</span></div>
     </a>
-    <a class="ha-card" data-t="dash" target="_blank" rel="noopener" href="https://public.tableau.com/app/profile/abdirahodan/viz/CustomerAnalysis_16842652385060/Dashboard1">
+    <a class="ha-card" data-t="dash" data-size="1400x1030" target="_blank" rel="noopener" href="https://public.tableau.com/app/profile/abdirahodan/viz/CustomerAnalysis_16842652385060/Dashboard1">
       <div class="ha-art"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="8"/><path d="M24 6v10M31 28l9 5"/></svg></div>
       <div class="ha-body"><span class="ha-meta">Tableau dashboard · 2023</span><h3>Customer analysis</h3><p>$233M in revenue broken down by state, region, month, age group, product category and gender.</p><span class="ha-go">View dashboard →</span></div>
     </a>
@@ -113,9 +112,6 @@ number_categories: 0 # set to zero to exclude
 </div>
 <script>
 (function(){
-  var words=['decisions','businesses','healthcare','communities'],r=document.getElementById('ha-rot'),i=0;
-  if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)
-    setInterval(function(){r.classList.add('out');setTimeout(function(){i=(i+1)%words.length;r.textContent=words[i];r.classList.remove('out');},360);},2600);
   var box=document.getElementById('ha-chips');
   if(location.hash==='#dashboards')setTimeout(function(){box.querySelector('[data-f=dash]').click();document.getElementById('work').scrollIntoView();},0);
   box.addEventListener('click',function(e){

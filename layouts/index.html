@@ -20,9 +20,6 @@
     </div>
     <div class="hh-art">
       {{ with .Params.images }}{{ range first 1 . }}<div class="hh-float"><img src="{{ . | relURL }}" alt="Small Act, Big Impact"></div>{{ end }}{{ end }}
-      <a class="ha-tag a" href="{{ "about/#dashboards" | relURL }}">Dashboards →</a>
-      <a class="ha-tag b" href="{{ "talk/" | relURL }}">Research →</a>
-      <a class="ha-tag c" href="{{ "blog/" | relURL }}">Blog →</a>
     </div>
   </div>
 
@@ -31,7 +28,7 @@
     <h2>A few things I’ve made</h2>
     <div class="ha-grid">
       {{ range . }}
-      <a class="ha-card" href="{{ .link }}"{{ if hasPrefix .link "http" }} target="_blank" rel="noopener"{{ end }}>
+      <a class="ha-card"{{ with .size }} data-size="{{ . }}"{{ end }} href="{{ .link }}"{{ if hasPrefix .link "http" }} target="_blank" rel="noopener"{{ end }}>
         <div class="ha-art">{{ partial "ha/icon.html" .icon }}</div>
         <div class="ha-body"><span class="ha-meta">{{ .label }}</span><h3>{{ .title }}</h3><p>{{ .text }}</p><span class="ha-go">{{ .go }}</span></div>
       </a>
@@ -48,5 +45,6 @@
     setInterval(function(){r.classList.add('out');setTimeout(function(){i=(i+1)%words.length;r.textContent=words[i];r.classList.remove('out');},360);},2600);
 })();
 </script>
+{{ partial "ha/viz.html" . }}
 </main>
 {{ end }}

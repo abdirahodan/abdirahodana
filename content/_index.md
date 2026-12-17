@@ -19,6 +19,7 @@ featured:
     label: "Tableau dashboard · 2023"
     text: "75,000+ consumer complaints broken down by issue, product, state and channel."
     icon: dashboard
+    size: "1050x1000"
     link: "https://public.tableau.com/app/profile/abdirahodan/viz/CompanyComplaints_16859066571650/Dashboard1"
     go: "View dashboard →"
   - title: "Climate change and infant mortality"

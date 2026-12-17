@@ -4,5 +4,6 @@
   {{ with site.GetPage "/about/header/index.md" }}
     {{ .RawContent | safeHTML }}
   {{ end }}
+  {{ partial "ha/viz.html" . }}
 </main>
 {{ end }}
