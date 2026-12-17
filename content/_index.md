@@ -1,7 +1,7 @@
 ---
 title: "Hodan Abdirahman"
 subtitle: "Greater Boston Area"
-description: "Business Analytics graduate student with a B.S. in Economics and a concentration in Data Science. My background includes environmental data analysis, quantitative research, and reporting automation."
+description: "Business Analytics grad student with a B.S. in Economics. I turn messy data into dashboards, research and stories that help people make better decisions."
 date: 2019-02-18T12:27:33-06:00
 images:
   - img/frontpage.png
