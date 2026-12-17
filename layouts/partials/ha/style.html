@@ -62,6 +62,27 @@
 @media(max-width:640px){.ha-tag.a{left:-14px;top:14%}.ha-tag.b{right:-14px;top:61%}.ha-tag.c{left:-14px;top:87%}.ha-tag{font-size:12px;padding:6px 10px}}
 @media (prefers-reduced-motion:reduce){.ha *,.ha *::before,.ha *::after{animation:none!important;transition:none!important}}
 @media(min-width:700px){.ha .ha-grid.ha-grid-2{grid-template-columns:repeat(2,minmax(0,340px));justify-content:center}}
+.hh-hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:30px 0 10px}
+.ha .hh-name{font-size:clamp(48px,7vw,78px);font-weight:300;line-height:1.05;color:var(--ha-accent)}
+.hh-bio{font-size:19px;line-height:1.6;max-width:46ch;margin:14px 0 0}
+.hh-btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.ha .hh-btns a.hh-btn{color:var(--ha-accent);text-decoration:none;font-weight:500;background:transparent;border:1.5px solid var(--ha-accent);border-radius:999px;padding:11px 22px;transition:background .2s,color .2s,transform .2s,box-shadow .2s}
+.ha .hh-btns a.hh-btn.solid{color:#fff;background:var(--ha-accent)}
+.ha .hh-btns a.hh-btn:hover{color:#fff;background:var(--ha-accent);transform:translateY(-3px);box-shadow:0 12px 22px -12px rgba(123,30,46,.8)}
+.ha .hh-btns a.hh-btn.solid:hover{background:var(--ha-olive);border-color:var(--ha-olive);box-shadow:0 12px 22px -12px rgba(64,69,58,.8)}
+.hh-text .ha-social{justify-content:flex-start;margin:18px 0 0 -10px}
+.hh-art{position:relative;width:min(400px,100%);justify-self:center;animation:ha-rise .9s ease both}
+.hh-float{animation:ha-bob 7s ease-in-out infinite}
+.hh-float img{display:block;width:84%;height:auto;margin:0 auto;transition:transform .7s ease}
+.hh-art:hover .hh-float img{transform:rotate(12deg) scale(1.04)}
+.ha .hh-art a.ha-tag{color:#2E3230;text-decoration:none;transition:background .2s,color .2s}
+.ha .hh-art a.ha-tag:hover{background:var(--ha-accent);border-color:var(--ha-accent);color:#fff}
+.ha .hh-art a.ha-tag.a{left:-18px;right:auto;top:13%}
+.ha .hh-art a.ha-tag.b{right:-14px;left:auto;top:48%}
+.ha .hh-art a.ha-tag.c{left:4px;right:auto;top:84%}
+.hh-work h2{text-align:center;margin-bottom:28px}
+.hh-all{justify-content:center}
+@media(max-width:800px){.hh-hero{grid-template-columns:1fr;gap:38px;text-align:center}.hh-bio{margin-left:auto;margin-right:auto}.hh-btns{justify-content:center}.hh-text .ha-social{justify-content:center;margin-left:0}.hh-art{width:min(300px,82%)}.ha .hh-art a.ha-tag.a{left:-22px}.ha .hh-art a.ha-tag.b{right:-22px}.ha .hh-art a.ha-tag.c{left:-6px}}
 .ha-pagehead{text-align:center;padding:36px 0 36px}
 .ha .ha-title{font-size:clamp(38px,6vw,60px);font-weight:300;color:var(--ha-accent)}
 .ha-pagehead p{color:var(--ha-muted);max-width:58ch;margin:16px auto 0}

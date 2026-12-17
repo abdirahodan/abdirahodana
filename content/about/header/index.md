@@ -26,7 +26,7 @@ number_categories: 0 # set to zero to exclude
 
 <!-- Projects: copy one <a class="ha-card"> block to add a new project.
      data-t sets which filter it shows under: dash, health, equity or econ -->
-<div class="ha-section">
+<div class="ha-section" id="work" style="scroll-margin-top:30px">
   <h2>Things I’ve made</h2>
   <p class="ha-lead">Dashboards, research, models and data stories. Pick a topic.</p>
   <div class="ha-chips" id="ha-chips">
@@ -117,6 +117,7 @@ number_categories: 0 # set to zero to exclude
   if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)
     setInterval(function(){r.classList.add('out');setTimeout(function(){i=(i+1)%words.length;r.textContent=words[i];r.classList.remove('out');},360);},2600);
   var box=document.getElementById('ha-chips');
+  if(location.hash==='#dashboards')setTimeout(function(){box.querySelector('[data-f=dash]').click();document.getElementById('work').scrollIntoView();},0);
   box.addEventListener('click',function(e){
     var c=e.target.closest('.ha-chip');if(!c)return;
     var f=c.getAttribute('data-f');

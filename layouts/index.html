@@ -1,0 +1,52 @@
+{{ define "main" }}
+{{/* Homepage. Edit the text, button label and featured projects in content/_index.md */}}
+<main class="page-main ph4 pb5" role="main">
+<div class="ha">
+  <div class="hh-hero">
+    <div class="hh-text">
+      <h1 class="hh-name">{{ .Title }}</h1>
+      {{ with .Params.subtitle }}<p class="ha-place">{{ . }}</p>{{ end }}
+      <p class="ha-say">I use data to improve <span class="ha-rot" id="ha-rot">decisions</span></p>
+      {{ with .Params.description }}<p class="hh-bio">{{ . | markdownify }}</p>{{ end }}
+      <div class="hh-btns">
+        {{ if .Params.show_action_link }}<a class="hh-btn solid" href="{{ .Params.action_link | relURL }}">{{ .Params.action_label | safeHTML }}</a>{{ end }}
+        <a class="hh-btn" href="{{ "about/#work" | relURL }}">See my work</a>
+      </div>
+      <div class="ha-social">
+        <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/hodanabdirahman" aria-label="LinkedIn"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.500v17A1.500 1.500 0 0 0 3.500 22h17a1.500 1.500 0 0 0 1.500-1.500v-17A1.500 1.500 0 0 0 20.500 2zM8 19H5v-9h3zM6.500 8.250a1.750 1.750 0 1 1 0-3.500 1.750 1.750 0 0 1 0 3.500zM19 19h-3v-4.700c0-1.400-.6-2-1.600-2-1.100 0-1.900.800-1.900 2.200V19h-3v-9h2.900v1.300c.400-.8 1.400-1.500 2.800-1.500 2 0 3.800 1.200 3.800 3.900z"/></svg></a>
+        <a href="mailto:abdirahodan@gmail.com" aria-label="Email"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 4h18a1 1 0 0 1 1 1v.500l-10 6.300L2 5.500V5a1 1 0 0 1 1-1zM2 7.900l10 6.300 10-6.300V19a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z"/></svg></a>
+        <a target="_blank" rel="noopener" href="https://public.tableau.com/app/profile/abdirahodan/vizzes" aria-label="Tableau"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20h18v2H3zM4 11h4v7H4zM10 3h4v15h-4zM16 7h4v11h-4z"/></svg></a>
+      </div>
+    </div>
+    <div class="hh-art">
+      {{ with .Params.images }}{{ range first 1 . }}<div class="hh-float"><img src="{{ . | relURL }}" alt="Small Act, Big Impact"></div>{{ end }}{{ end }}
+      <a class="ha-tag a" href="{{ "about/#dashboards" | relURL }}">Dashboards →</a>
+      <a class="ha-tag b" href="{{ "talk/" | relURL }}">Research →</a>
+      <a class="ha-tag c" href="{{ "blog/" | relURL }}">Blog →</a>
+    </div>
+  </div>
+
+  {{ with .Params.featured }}
+  <div class="ha-section hh-work">
+    <h2>A few things I’ve made</h2>
+    <div class="ha-grid">
+      {{ range . }}
+      <a class="ha-card" href="{{ .link }}"{{ if hasPrefix .link "http" }} target="_blank" rel="noopener"{{ end }}>
+        <div class="ha-art">{{ partial "ha/icon.html" .icon }}</div>
+        <div class="ha-body"><span class="ha-meta">{{ .label }}</span><h3>{{ .title }}</h3><p>{{ .text }}</p><span class="ha-go">{{ .go }}</span></div>
+      </a>
+      {{ end }}
+    </div>
+    <div class="hh-btns hh-all"><a class="hh-btn" href="{{ "about/#work" | relURL }}">See all projects →</a></div>
+  </div>
+  {{ end }}
+</div>
+<script>
+(function(){
+  var words=['decisions','businesses','healthcare','communities'],r=document.getElementById('ha-rot'),i=0;
+  if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)
+    setInterval(function(){r.classList.add('out');setTimeout(function(){i=(i+1)%words.length;r.textContent=words[i];r.classList.remove('out');},360);},2600);
+})();
+</script>
+</main>
+{{ end }}
