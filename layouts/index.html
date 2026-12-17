@@ -6,7 +6,7 @@
     <div class="hh-text">
       <h1 class="hh-name">{{ .Title }}</h1>
       {{ with .Params.subtitle }}<p class="ha-place">{{ . }}</p>{{ end }}
-      <p class="ha-say">I use data to improve <span class="ha-rot" id="ha-rot">decisions</span></p>
+      <p class="ha-say">I use data to improve <span class="ha-rot" id="ha-rot">decision-making</span></p>
       {{ with .Params.description }}<p class="hh-bio">{{ . | markdownify }}</p>{{ end }}
       <div class="hh-btns">
         {{ if .Params.show_action_link }}<a class="hh-btn solid" href="{{ .Params.action_link | relURL }}">{{ .Params.action_label | safeHTML }}</a>{{ end }}
@@ -40,7 +40,7 @@
 </div>
 <script>
 (function(){
-  var words=['decisions','businesses','healthcare','communities'],r=document.getElementById('ha-rot'),i=0;
+  var words=['decision-making','operational efficiency','business performance','risk management'],r=document.getElementById('ha-rot'),i=0;
   if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)
     setInterval(function(){r.classList.add('out');setTimeout(function(){i=(i+1)%words.length;r.textContent=words[i];r.classList.remove('out');},360);},2600);
 })();
