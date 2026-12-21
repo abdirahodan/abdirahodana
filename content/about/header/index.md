@@ -20,7 +20,7 @@ number_categories: 0 # set to zero to exclude
     <a href="mailto:abdirahodan@gmail.com" aria-label="Email"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 4h18a1 1 0 0 1 1 1v.500l-10 6.300L2 5.500V5a1 1 0 0 1 1-1zM2 7.900l10 6.300 10-6.300V19a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z"/></svg></a>
     <a target="_blank" rel="noopener" href="https://public.tableau.com/app/profile/abdirahodan/vizzes" aria-label="Tableau"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20h18v2H3zM4 11h4v7H4zM10 3h4v15h-4zM16 7h4v11h-4z"/></svg></a>
   </div>
-  <p class="ha-bio">I’m a Business Analytics graduate student with a B.S. in Economics and a concentration in Data Science. My background includes environmental data analysis, quantitative research, and reporting automation.</p>
+  <p class="ha-bio">I’m a Business Analytics graduate student with a background in Economics and Data Science. I turn complex data into actionable insights through business intelligence, quantitative research, and process automation.</p>
 </div>
 
 <!-- Projects: copy one <a class="ha-card"> block to add a new project.
