@@ -20,7 +20,7 @@ number_categories: 0 # set to zero to exclude
     <a href="mailto:abdirahodan@gmail.com" aria-label="Email"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 4h18a1 1 0 0 1 1 1v.500l-10 6.300L2 5.500V5a1 1 0 0 1 1-1zM2 7.900l10 6.300 10-6.300V19a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z"/></svg></a>
     <a target="_blank" rel="noopener" href="https://public.tableau.com/app/profile/abdirahodan/vizzes" aria-label="Tableau"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20h18v2H3zM4 11h4v7H4zM10 3h4v15h-4zM16 7h4v11h-4z"/></svg></a>
   </div>
-  <p class="ha-bio">I’m a Business Analytics graduate student at UMass Lowell with a B.S. in Economics and a concentration in Data Science. My background includes environmental data analysis, quantitative research, and reporting automation. At Schneider Electric, I built KPI dashboards for executives and automated reporting workflows, and today I also tutor English language learners.</p>
+  <p class="ha-bio">I’m a Business Analytics graduate student with a B.S. in Economics and a concentration in Data Science. My background includes environmental data analysis, quantitative research, and reporting automation.</p>
 </div>
 
 <!-- Projects: copy one <a class="ha-card"> block to add a new project.
@@ -90,9 +90,8 @@ number_categories: 0 # set to zero to exclude
   <h2>How I got here</h2>
   <ul class="ha-tl">
     <li><small>Now · Expected Dec 2027</small><h3>M.S. in Business Analytics, UMass Lowell</h3><p>Coursework in business intelligence, data mining and data quality. I’m also expanding my knowledge of healthcare analytics: how data can improve operations, resource allocation and patient outcomes.</p></li>
-    <li><small>Now</small><h3>English language (ELL) tutor</h3><p>Helping English learners build confidence, and getting very good at explaining complicated things simply, which is half the job of a data analyst.</p></li>
-    <li><small>Mar 2025 – Apr 2026</small><h3>Substitute and Long-Term Business Teacher, Mechanicsburg Area School District</h3><p>Supported middle and high school classrooms, adapting instruction to what students needed while keeping an organized, welcoming place to learn.</p></li>
-    <li><small>Aug 2023 – Jan 2025</small><h3>Environmental, Health and Safety Intern, Schneider Electric</h3><p>Built KPI dashboards and executive-ready visuals to track risk and safety metrics, automated data collection and reporting with Excel, Power Automate, Microsoft Forms and VBA, and helped develop a North America risk assessment protocol. <a href="https://blog.se.com/life-at-schneider-electric/2024/07/25/interns-making-an-impact/" target="_blank" rel="noopener">Featured in their Intern Impact campaign →</a></p></li>
+    <li><small>Now</small><h3>English Learner Academic Support & Intervention</h3><p>Analyze student performance data, monitor academic progress, identify learning gaps, and develop targeted interventions. Collaborate with educators to evaluate student outcomes and inform data-driven instructional decisions.</p></li>
+    <li><small>Aug 2023 – Jan 2025</small><h3>Environmental, Health and Safety Intern, Schneider Electric</h3><p>Developed KPI dashboards and executive-level reports to monitor risk, safety performance, and operational trends. Automated data collection and reporting workflows using Excel, Power Automate, Microsoft Forms, and VBA. Collaborated with engineering, quality, and operations teams to improve data accuracy, standardize processes, and support the development of a North American risk assessment protocol. <a href="https://blog.se.com/life-at-schneider-electric/2024/07/25/interns-making-an-impact/" target="_blank" rel="noopener">Featured in their Intern Impact campaign →</a></p></li>
     <li><small>Dec 2024</small><h3>B.S. in Economics and Data Science, Shippensburg University</h3><p>Dean’s List, Spring and Fall 2023. Coursework in statistics, environmental economics, microeconomics, macroeconomics, R, Python and Java.</p></li>
   </ul>
 </div>
