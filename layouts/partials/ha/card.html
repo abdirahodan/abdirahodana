@@ -1,4 +1,4 @@
 <a class="ha-card" data-t="{{ .Params.card_topics }}" href="{{ .RelPermalink }}">
-  <div class="ha-art">{{ partial "ha/icon.html" (.Params.card_icon | default "chart") }}</div>
+  <div class="ha-art{{ with .Params.card_image }} ha-photo{{ end }}">{{ with .Params.card_image }}<img src="{{ . | relURL }}" alt="" loading="lazy">{{ else }}{{ partial "ha/icon.html" (.Params.card_icon | default "chart") }}{{ end }}</div>
   <div class="ha-body"><span class="ha-meta">{{ .Params.card_label | default "Data story" }} · {{ .Date.Format "2006" }}</span><h3>{{ .Params.card_title | default .Title }}</h3><p>{{ .Params.card_text | default (.Params.excerpt | plainify | truncate 160) }}</p><span class="ha-go">Read it →</span></div>
 </a>

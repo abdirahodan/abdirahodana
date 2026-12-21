@@ -2,6 +2,7 @@
 card_title: "Astronaut missions"
 card_text: "Comparing regression techniques on astronaut mission data."
 card_icon: rocket
+card_image: "/img/cards/astronaut.jpg"
 card_label: "Modeling"
 card_topics: "econ"
 title: "Comparing Regression Techniques for

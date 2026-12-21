@@ -2,6 +2,7 @@
 card_title: "NYPD hate crimes"
 card_text: "Exploring hate crime data in New York City and what it means for community safety."
 card_icon: shield
+card_image: "/img/cards/nypd.jpg"
 card_label: "Data story"
 card_topics: "equity"
 title: "NYPD Hate Crimes"

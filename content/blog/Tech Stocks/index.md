@@ -2,6 +2,7 @@
 card_title: "Tech giants tumble"
 card_text: "Have mega-cap tech stocks reached their limit? A look at the market in R."
 card_icon: stocks
+card_image: "/img/cards/tech-stocks.jpg"
 card_label: "Data story"
 card_topics: "econ"
 title: "Tech Giants Tumble: Have these Tech Giants Reached Their Limit?"

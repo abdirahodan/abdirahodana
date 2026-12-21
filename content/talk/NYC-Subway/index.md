@@ -2,6 +2,7 @@
 card_title: "Subway lines and social divides"
 card_text: "Using a decision tree to find who gets left out of subway access across New York’s five boroughs."
 card_icon: train
+card_image: "/img/cards/subway.jpg"
 card_label: "Research"
 card_topics: "equity"
 title: "Subway Lines and Social Divides: Analyzing Transit Disparities in NYC's Neighborhood"

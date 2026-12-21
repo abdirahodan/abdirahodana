@@ -2,6 +2,7 @@
 card_title: "Climate change and infant mortality"
 card_text: "A two-way fixed effects model of how environmental stressors relate to infant health and gender-based violence in the U.S."
 card_icon: heart
+card_image: "/img/cards/climate.jpg"
 card_label: "Research"
 card_topics: "health"
 title: "Exploring Links Between Climate Change, Infant Mortality, and Gender - Based Violence in the U.S."

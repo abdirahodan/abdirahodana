@@ -45,31 +45,31 @@ number_categories: 0 # set to zero to exclude
       <div class="ha-body"><span class="ha-meta">Tableau dashboard · 2023</span><h3>Customer analysis</h3><p>$233M in revenue broken down by state, region, month, age group, product category and gender.</p><span class="ha-go">View dashboard →</span></div>
     </a>
     <a class="ha-card" data-t="health" href="/talk/climate-change-imr/">
-      <div class="ha-art"><svg viewBox="0 0 48 48"><path d="M24 40S7 30 7 18a9 9 0 0 1 17-4 9 9 0 0 1 17 4c0 12-17 22-17 22z"/><path d="M10 25h9l3-7 5 13 3-6h8"/></svg></div>
+      <div class="ha-art ha-photo"><img src="/img/cards/climate.jpg" alt="" loading="lazy"></div>
       <div class="ha-body"><span class="ha-meta">Research · 2024</span><h3>Climate change and infant mortality</h3><p>A two-way fixed effects model of how environmental stressors relate to infant health and gender-based violence in the U.S.</p><span class="ha-go">Read it →</span></div>
     </a>
     <a class="ha-card" data-t="equity" href="/talk/nyc-subway/">
-      <div class="ha-art"><svg viewBox="0 0 48 48"><rect x="11" y="6" width="26" height="31" rx="7"/><path d="M11 22h26M16 37l-5 6M32 37l5 6"/><circle cx="18" cy="29" r="2"/><circle cx="30" cy="29" r="2"/></svg></div>
+      <div class="ha-art ha-photo"><img src="/img/cards/subway.jpg" alt="" loading="lazy"></div>
       <div class="ha-body"><span class="ha-meta">Research · 2023</span><h3>Subway lines and social divides</h3><p>Using a decision tree to find who gets left out of subway access across New York’s five boroughs.</p><span class="ha-go">Read it →</span></div>
     </a>
     <a class="ha-card" data-t="health" href="/blog/beez-in-the-trap/">
-      <div class="ha-art"><svg viewBox="0 0 48 48"><ellipse cx="24" cy="30" rx="11" ry="14"/><path d="M14 25h20M14 34h20M20 16c-14-2-15-13-5-12 7 1 8 8 8 12M28 16c14-2 15-13 5-12-7 1-8 8-8 12"/></svg></div>
+      <div class="ha-art ha-photo"><img src="/img/cards/bees.jpg" alt="" loading="lazy"></div>
       <div class="ha-body"><span class="ha-meta">Data story · 2023</span><h3>Lost buzz: bee colony losses</h3><p>Maps, correlations and clustering on USDA data to see what’s happening to America’s honeybees.</p><span class="ha-go">Read it →</span></div>
     </a>
     <a class="ha-card" data-t="equity" href="/blog/hate-crime-nypd/">
-      <div class="ha-art"><svg viewBox="0 0 48 48"><path d="M24 4l17 7v12c0 10-7 17-17 21C14 40 7 33 7 23V11z"/><path d="M17 31V22M24 31V15M31 31V25"/></svg></div>
+      <div class="ha-art ha-photo"><img src="/img/cards/nypd.jpg" alt="" loading="lazy"></div>
       <div class="ha-body"><span class="ha-meta">Data story · 2023</span><h3>NYPD hate crimes</h3><p>Exploring hate crime data in New York City and what it means for community safety.</p><span class="ha-go">Read it →</span></div>
     </a>
     <a class="ha-card" data-t="econ" href="/blog/astronaut-mission/">
-      <div class="ha-art"><svg viewBox="0 0 48 48"><path d="M24 4c9 7 11 18 8 29H16C13 22 15 11 24 4zM16 25l-7 8v7l9-6M32 25l7 8v7l-9-6M24 38v6"/><circle cx="24" cy="18" r="4"/></svg></div>
+      <div class="ha-art ha-photo"><img src="/img/cards/astronaut.jpg" alt="" loading="lazy"></div>
       <div class="ha-body"><span class="ha-meta">Modeling · 2023</span><h3>Astronaut missions</h3><p>Comparing regression techniques on astronaut mission data.</p><span class="ha-go">Read it →</span></div>
     </a>
     <a class="ha-card" data-t="econ" href="/blog/tech-stocks/">
-      <div class="ha-art"><svg viewBox="0 0 48 48"><path d="M6 6v36h36M12 17l9 9 7-7 13 15M41 23v11H30"/></svg></div>
+      <div class="ha-art ha-photo"><img src="/img/cards/tech-stocks.jpg" alt="" loading="lazy"></div>
       <div class="ha-body"><span class="ha-meta">Data story · 2023</span><h3>Tech giants tumble</h3><p>Have mega-cap tech stocks reached their limit? A look at the market in R.</p><span class="ha-go">Read it →</span></div>
     </a>
     <a class="ha-card" data-t="equity econ" href="/blog/racial-disparities/">
-      <div class="ha-art"><svg viewBox="0 0 48 48"><path d="M2 17L24 7l22 10-22 10zM11 22v12c8 7 18 7 26 0V22M46 17v15"/></svg></div>
+      <div class="ha-art ha-photo"><img src="/img/cards/student-debt.jpg" alt="" loading="lazy"></div>
       <div class="ha-body"><span class="ha-meta">Data story · 2019</span><h3>Race and student loan debt</h3><p>Patterns and trends in student debt across racial groups, explored and visualized in R.</p><span class="ha-go">Read it →</span></div>
     </a>
   </div>

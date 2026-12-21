@@ -29,7 +29,7 @@
     <div class="ha-grid">
       {{ range . }}
       <a class="ha-card"{{ with .size }} data-size="{{ . }}"{{ end }} href="{{ .link }}"{{ if hasPrefix .link "http" }} target="_blank" rel="noopener"{{ end }}>
-        <div class="ha-art">{{ partial "ha/icon.html" .icon }}</div>
+        <div class="ha-art{{ with .image }} ha-photo{{ end }}">{{ with .image }}<img src="{{ . | relURL }}" alt="" loading="lazy">{{ else }}{{ partial "ha/icon.html" .icon }}{{ end }}</div>
         <div class="ha-body"><span class="ha-meta">{{ .label }}</span><h3>{{ .title }}</h3><p>{{ .text }}</p><span class="ha-go">{{ .go }}</span></div>
       </a>
       {{ end }}

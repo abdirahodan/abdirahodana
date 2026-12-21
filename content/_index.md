@@ -26,12 +26,14 @@ featured:
     label: "Research · 2024"
     text: "How environmental stressors relate to infant health and gender-based violence in the U.S."
     icon: heart
+    image: "/img/cards/climate.jpg"
     link: "/talk/climate-change-imr/"
     go: "Read it →"
   - title: "Lost buzz: bee colony losses"
     label: "Data story · 2023"
     text: "Maps, correlations and clustering on USDA data to see what’s happening to America’s honeybees."
     icon: bee
+    image: "/img/cards/bees.jpg"
     link: "/blog/beez-in-the-trap/"
     go: "Read it →"
 ---
